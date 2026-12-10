@@ -1,0 +1,16 @@
+n=int(input("Enter a num:"))
+alphabets=['A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','X','Y','Z']
+if n>0:
+  word=alphabets[0:n]
+  for i in word:
+    for j in word:
+      print(i)
+      print(i*2)
+      print(j*3)
+      print(j*3)
+      print(j*2)
+      print(j*1)
+      if word.count(i)>1:
+        break
+      if word.count(j)>1:
+        break
